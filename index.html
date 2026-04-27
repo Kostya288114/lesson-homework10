@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 10</title>
+
+  </head>
+  <body>
+    <header>
+    </header>
+    <main>
+      <script>
+
+    //   // Дано історію цін на цінні папери за деякий період (згенерувати від 1 до 10000)
+    //   const listPrice = Array.from(
+    //     { length: 10 }, () => 1 + (Math.floor(Math.random() * 10000))
+    //   )
+    //   document.write(`0) ${listPrice} <br>`)
+
+    //   // =====================================================
+
+    //   // 1)Сформувати новий масив, у якому є тільки ті, що більші за 1000 грн.
+    //   const listNumberMoreThanThousand = listPrice.filter(
+    //     element => element > 1000
+    //   )
+    //   document.write(`1) ${listNumberMoreThanThousand} <br> `)
+
+    //   // =====================================================
+
+    //   // 2)Сформувати новий масив, у якому є номери тільки тих, що більші за 1000 грн.
+    //   const arrIndexNumberMoreThousand = listPrice.reduce((arr, price, index) => {
+    //     if (price > 1000) {
+    //       arr.push(index)
+    //     }
+    //     return arr
+    //   }, [])
+
+    //   document.write(`2) ${arrIndexNumberMoreThousand} <br>`)
+
+    //   // =====================================================
+
+    //   // 3)Сформувати список з тих цін, які більші за попереднє значення
+    //   function rule(item1, item2) {
+    //     if (item1 > item2) {
+    //       return 1
+    //     }
+    //     else {
+    //       if (item1 < item2) {
+    //         return -1
+    //       }
+    //       else {
+    //         return 0
+    //       }
+    //     }
+    //   }
+
+    //   listPrice.sort(rule)
+
+    //   document.write(`3) ${listPrice} <br>`)
+
+    //   // =====================================================
+
+    //   // 4)Сформувати новий масив, що міститиме значення цін у відсотках стосовно максимального
+    //   const maxNum = listPrice.reduce(
+    //   (maxNum, price) => {
+    //     if (price > maxNum) {
+    //       return price
+    //     } else {
+    //       return maxNum
+    //     }
+    //   }
+    // )
+
+    // const listNumberPercent = listPrice.map(
+    //   price => ((price / maxNum) * 100).toFixed(2) + '% '
+    // )
+
+    // document.write(`4) ${listNumberPercent} <br>`)
+
+    //   // =====================================================
+
+    //   // 5)Підрахувати кількість змін цін
+    //   let changes = 0
+
+    //   listPrice.forEach((price, index) => {
+    //     if (index > 0 && price !== listPrice[index - 1]) {
+    //       changes++
+    //     }
+    //   })
+
+    //   document.write(`5) ${changes} разів ціна змінилася. <br>`)
+
+    //   // =====================================================
+
+    //   // 6)Визначити, чи є ціна, що менше 1000
+    //   let priceIsMinor = 0
+    //   let wordPrice = 'цін які є менші за 1000грн.'
+
+    //   listPrice.forEach((price, index) => {
+    //     if (price < 1000) {
+    //       priceIsMinor++
+    //       wordPrice = 'ціни які є менші за 1000грн.'
+    //     }
+    //   })
+    //   if (priceIsMinor === 1) {
+    //     wordPrice = 'ціна яка є меншою за 1000грн.'
+    //   }
+
+    //   document.write(`6) Є ${priceIsMinor} ${wordPrice} <br>`)
+
+    //   // =====================================================
+
+    //   // 7)Визначати, чи усі ціни більше за 1000
+
+    //   let trueOrFalse = true
+
+    //   listPrice.forEach((price) => {
+    //     if (price <= 1000) {
+    //       trueOrFalse = false
+    //     }
+    //   })
+
+    //   document.write(`7) ${trueOrFalse} <br>`)
+
+    //   // =====================================================
+
+    //   //  8)Підрахувати кількість цін, що більше за 1000
+
+
+    //   let priceCounter = 0
+
+    //   listPrice.forEach((price) => {
+    //     if (price > 1000) {
+    //       priceCounter++
+    //     }
+    //   })
+
+    //   document.write(`8) ${priceCounter} цін більші за 1000грн. <br>`)
+
+    //   // =====================================================
+
+    //   //   9)Підрахувати суму цін, що більше за 1000
+
+    //   let priceSum = 0
+
+    //   listPrice.forEach((price) => {
+    //     if (price > 1000) {
+    //       priceSum += price
+    //     }
+    //   })
+
+    //   document.write(`9) Сума цін = ${priceSum}грн. <br>`)
+
+    //   // =====================================================
+
+    //   //   10)Знайти першу ціну, що більше за 1000
+
+    //   const firstPrice = listPrice.find(
+    //     (price, index, baseArrRef) => price > 1000 
+    //   )
+
+    //   document.write(`10) Перша ціна, що є більшою за 1000 це ${firstPrice}грн. <br>`)
+
+    //   // =====================================================
+
+    //   //   11)Знайти індекс першої ціни, що більше за 1000
+
+    //   const firstIndex = listPrice.findIndex(
+    //     (price) => price > 1000
+    //   )
+
+    //   document.write(`11) Перший індекс першої ціни, що більше за 1000 це ${firstIndex}. <br>`)
+
+    //   // =====================================================
+
+    //   //   13)Знайти індекс останньої ціни, що більше за 1000
+
+    //   const lastPrice = listPrice.findLast(
+    //     (price, index, baseArrRef) => price > 1000 
+    //   )
+
+    //   document.write(`12) Остання ціна, що є більшою за 1000 це ${lastPrice}грн. <br>`)
+
+    //   // =====================================================
+
+    //   //   13)Знайти індекс останньої ціни, що більше за 1000
+
+    //   const lastIndex = listPrice.findLastIndex(
+    //     (price) => price > 1000
+    //   )
+
+    //   document.write(`13) Останій індекс останньої ціни, що більше за 1000 це ${firstIndex}.`)
+
+      </script>
+    </main>
+    <footer>
+    </footer>
+  </body>
+</html>
